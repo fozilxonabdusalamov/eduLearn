@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EduLearn Academy bilan bog'laning: qabul, kurslar va konsultatsiya bo'yicha yordam.">
+  <meta name="theme-color" content="#0f4c5c">
+  <title>EduLearn Academy | Aloqa</title>
+  <link rel="stylesheet" href="css/app.min.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Asosiy kontentga o'tish</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="EduLearn Academy bosh sahifa">
+        <img src="images/icons/logo-mark.svg" alt="" width="36" height="36">
+        <span>EduLearn Academy</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Navigatsiyani ochish yoki yopish">
+        <span class="nav-toggle-text">Menyu</span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Asosiy navigatsiya">
+        <ul class="nav-list">
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="courses.html">Kurslar</a></li>
+          <li><a href="instructors.html">Mentorlar</a></li>
+          <li><a href="schedule.html">Jadval</a></li>
+          <li><a href="register.html">Ro'yxatdan o'tish</a></li>
+          <li><a href="about.html">Akademiya haqida</a></li>
+          <li><a href="contact.html">Aloqa</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-hero section" aria-labelledby="contact-title">
+      <div class="container">
+        <p class="eyebrow">Qo'llab-quvvatlash</p>
+        <h1 id="contact-title">Sizga yordam berishga tayyormiz</h1>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="contact-details-title">
+      <div class="container contact-grid">
+        <article class="card contact-card" aria-labelledby="contact-details-title">
+          <h2 id="contact-details-title">Bog'lanish ma'lumotlari</h2>
+          <ul class="contact-list">
+            <li>
+              <img src="images/icons/phone.svg" alt="" width="20" height="20">
+              <span><strong>Telefon:</strong> +998 90 123 45 67</span>
+            </li>
+            <li>
+              <img src="images/icons/mail.svg" alt="" width="20" height="20">
+              <span><strong>Email:</strong> hello@edulearn.academy</span>
+            </li>
+            <li>
+              <img src="images/icons/location.svg" alt="" width="20" height="20">
+              <span><strong>Manzil:</strong> Toshkent shahri, Learning Avenue 12</span>
+            </li>
+          </ul>
+          <p class="muted">Ish vaqti: Dushanba-Shanba, 09:00-19:00</p>
+        </article>
+
+        <form class="card contact-form" id="contactForm" novalidate>
+          <div class="form-field">
+            <label for="contactName">Ism</label>
+            <input id="contactName" name="contactName" type="text" required>
+          </div>
+
+          <div class="form-field">
+            <label for="contactEmail">Email</label>
+            <input id="contactEmail" name="contactEmail" type="email" required>
+          </div>
+
+          <div class="form-field">
+            <label for="contactMessage">Xabar</label>
+            <textarea id="contactMessage" name="contactMessage" rows="5" required></textarea>
+          </div>
+
+          <button class="btn btn-primary" type="submit">Xabar yuborish</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© 2026 EduLearn Academy. Barcha huquqlar himoyalangan.</p>
+      <nav aria-label="Footer havolalari">
+        <ul class="footer-links">
+          <li><a href="about.html">Akademiya haqida</a></li>
+          <li><a href="contact.html">Qo'llab-quvvatlash</a></li>
+          <li><a href="register.html">Ariza topshirish</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/app.min.js" defer></script>
+</body>
+</html>

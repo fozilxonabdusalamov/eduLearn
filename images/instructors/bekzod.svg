@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <rect width="320" height="320" fill="#eaf3ff"/>
+  <circle cx="160" cy="120" r="58" fill="#f4cfb5"/>
+  <rect x="86" y="190" width="148" height="92" rx="36" fill="#1f6f8b"/>
+  <text x="160" y="304" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="26" fill="#1f6f8b" font-weight="700">Bekzod</text>
+</svg>

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "frontend-foundations",
+    "title": "Frontend asoslari",
+    "category": "Veb dasturlash",
+    "level": "Boshlang'ich",
+    "duration": "12 hafta",
+    "startDate": "2026-yil 1-mart",
+    "price": "$299",
+    "schedule": "Dush, Chor, Juma · 19:00-21:00",
+    "mode": "Gibrid",
+    "seats": 24,
+    "description": "HTML5, CSS3 va JavaScript asoslari, responsive layout va real loyiha ustida ishlash.",
+    "image": "images/courses/frontend-foundations.svg",
+    "instructor": {
+      "name": "Kamola Usmanova",
+      "role": "Senior Frontend muhandisi",
+      "bio": "Ishlab chiqarish darajasidagi UI tizimlari va frontend arxitekturasida katta tajribaga ega.",
+      "photo": "images/instructors/kamola.svg"
+    }
+  },
+  {
+    "id": "react-mastery",
+    "title": "React chuqurlashtirilgan",
+    "category": "Veb dasturlash",
+    "level": "O'rta",
+    "duration": "10 hafta",
+    "startDate": "2026-yil 15-mart",
+    "price": "$399",
+    "schedule": "Sesh, Pay · 20:00-22:00",
+    "mode": "Onlayn",
+    "seats": 20,
+    "description": "React komponent arxitekturasi, router, state boshqaruvi va API integratsiyasi.",
+    "image": "images/courses/react-mastery.svg",
+    "instructor": {
+      "name": "Kamola Usmanova",
+      "role": "Senior Frontend muhandisi",
+      "bio": "Murakkab web loyihalarda samarali va kengaytiriladigan frontend yechimlarini ishlab chiqadi.",
+      "photo": "images/instructors/kamola.svg"
+    }
+  },
+  {
+    "id": "data-science-bootcamp",
+    "title": "Data Science intensiv",
+    "category": "Ma'lumotlar tahlili",
+    "level": "O'rta",
+    "duration": "14 hafta",
+    "startDate": "2026-yil 8-mart",
+    "price": "$499",
+    "schedule": "Sesh, Pay · 18:30-21:30",
+    "mode": "Oflayn",
+    "seats": 18,
+    "description": "Python orqali ma'lumot tahlili, vizualizatsiya, statistika va machine learning amaliyoti.",
+    "image": "images/courses/data-science-bootcamp.svg",
+    "instructor": {
+      "name": "Bekzod Karimov",
+      "role": "Data Science rahbari",
+      "bio": "Real biznes vazifalarida data-driven qarorlar va ML modellarini joriy etadi.",
+      "photo": "images/instructors/bekzod.svg"
+    }
+  },
+  {
+    "id": "ml-advanced",
+    "title": "Kengaytirilgan Machine Learning",
+    "category": "Ma'lumotlar tahlili",
+    "level": "Yuqori",
+    "duration": "10 hafta",
+    "startDate": "2026-yil 5-aprel",
+    "price": "$599",
+    "schedule": "Shanba · 11:00-15:00",
+    "mode": "Oflayn",
+    "seats": 14,
+    "description": "Feature engineering, model optimizatsiyasi, validatsiya va production jarayonlari.",
+    "image": "images/courses/ml-advanced.svg",
+    "instructor": {
+      "name": "Bekzod Karimov",
+      "role": "Data Science rahbari",
+      "bio": "Machine learning operatsiyalari va katta hajmdagi model tajribalari bo'yicha mutaxassis.",
+      "photo": "images/instructors/bekzod.svg"
+    }
+  },
+  {
+    "id": "uiux-essentials",
+    "title": "UI/UX asoslari",
+    "category": "Dizayn",
+    "level": "Boshlang'ich",
+    "duration": "8 hafta",
+    "startDate": "2026-yil 22-mart",
+    "price": "$249",
+    "schedule": "Shanba · 10:00-14:00",
+    "mode": "Onlayn",
+    "seats": 26,
+    "description": "Design thinking, UX tadqiqot, wireframe, prototip va vizual tizimlar bo'yicha amaliy kurs.",
+    "image": "images/courses/uiux-essentials.svg",
+    "instructor": {
+      "name": "Shahnoza Aliyeva",
+      "role": "UX/UI dizayn rahbari",
+      "bio": "Raqamli mahsulotlar uchun foydalanuvchi markazidagi dizayn tizimlarini quradi.",
+      "photo": "images/instructors/shahnoza.svg"
+    }
+  },
+  {
+    "id": "digital-marketing-pro",
+    "title": "Digital marketing professional",
+    "category": "Marketing",
+    "level": "O'rta",
+    "duration": "9 hafta",
+    "startDate": "2026-yil 29-mart",
+    "price": "$279",
+    "schedule": "Yakshanba · 11:00-14:00",
+    "mode": "Onlayn",
+    "seats": 30,
+    "description": "SEO, paid ads, kontent strategiyasi va analytics yordamida o'sish modelini qurish.",
+    "image": "images/courses/digital-marketing-pro.svg",
+    "instructor": {
+      "name": "Alisher Turaev",
+      "role": "Digital marketing strateg",
+      "bio": "Kampaniyalar samaradorligini oshirish va barqaror growth strategiyasini ishlab chiqadi.",
+      "photo": "images/instructors/alisher.svg"
+    }
+  }
+]

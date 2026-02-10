@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EduLearn Academy kurslariga ro'yxatdan o'tish formasi. Arizani to'ldiring va tasdiqlang.">
+  <meta name="theme-color" content="#0f4c5c">
+  <title>EduLearn Academy | Ro'yxatdan o'tish</title>
+  <link rel="stylesheet" href="css/app.min.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Asosiy kontentga o'tish</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="EduLearn Academy bosh sahifa">
+        <img src="images/icons/logo-mark.svg" alt="" width="36" height="36">
+        <span>EduLearn Academy</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Navigatsiyani ochish yoki yopish">
+        <span class="nav-toggle-text">Menyu</span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Asosiy navigatsiya">
+        <ul class="nav-list">
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="courses.html">Kurslar</a></li>
+          <li><a href="instructors.html">Mentorlar</a></li>
+          <li><a href="schedule.html">Jadval</a></li>
+          <li><a href="register.html">Ro'yxatdan o'tish</a></li>
+          <li><a href="about.html">Akademiya haqida</a></li>
+          <li><a href="contact.html">Aloqa</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-hero section" aria-labelledby="register-title">
+      <div class="container">
+        <p class="eyebrow">Qabul Jarayoni</p>
+        <h1 id="register-title">Yangi guruhga ro'yxatdan o'ting</h1>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="register-form-title">
+      <div class="container register-layout">
+        <article class="card register-info">
+          <h2 id="register-form-title">Ariza topshirish bosqichlari</h2>
+          <ol>
+            <li>Formani to'g'ri ma'lumotlar bilan to'ldiring.</li>
+            <li>Kurs va o'qish formatini tanlang.</li>
+            <li>Menejerimiz 1 ish kuni ichida siz bilan bog'lanadi.</li>
+          </ol>
+          <p class="muted"><span aria-hidden="true">*</span> bilan belgilangan maydonlar majburiy.</p>
+        </article>
+
+        <form id="register-form" class="card register-form" novalidate aria-describedby="formSuccess">
+          <div class="form-field" id="field-fullName">
+            <label for="fullName">To'liq ism <span aria-hidden="true">*</span></label>
+            <input id="fullName" name="fullName" type="text" autocomplete="name" required aria-describedby="fullNameHint fullNameError">
+            <p id="fullNameHint" class="field-hint">Kamida 3 ta belgidan iborat bo'lishi kerak.</p>
+            <p id="fullNameError" class="field-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-field" id="field-email">
+            <label for="email">Email <span aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="emailError">
+            <p id="emailError" class="field-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-field" id="field-phone">
+            <label for="phone">Telefon <span aria-hidden="true">*</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="phoneHint phoneError">
+            <p id="phoneHint" class="field-hint">Masalan: +998 90 123 45 67</p>
+            <p id="phoneError" class="field-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-field" id="field-course">
+            <label for="course">Kursni tanlang <span aria-hidden="true">*</span></label>
+            <select id="course" name="course" required aria-describedby="courseError">
+              <option value="">Kursni tanlang</option>
+            </select>
+            <p id="courseError" class="field-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-field" id="field-studyMode">
+            <label for="studyMode">O'qish formati <span aria-hidden="true">*</span></label>
+            <select id="studyMode" name="studyMode" required aria-describedby="studyModeError">
+              <option value="">Formatni tanlang</option>
+              <option value="Onlayn">Onlayn</option>
+              <option value="Oflayn">Oflayn</option>
+              <option value="Gibrid">Gibrid</option>
+            </select>
+            <p id="studyModeError" class="field-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-field" id="field-message">
+            <label for="message">Qo'shimcha izoh (ixtiyoriy)</label>
+            <textarea id="message" name="message" rows="4" placeholder="Maqsadingiz haqida qisqacha yozing"></textarea>
+          </div>
+
+          <div class="form-field checkbox-field" id="field-terms">
+            <label class="check-label" for="terms">
+              <input id="terms" name="terms" type="checkbox" required aria-describedby="termsError">
+              Men foydalanish shartlari va maxfiylik siyosatiga roziman.
+            </label>
+            <p id="termsError" class="field-error" aria-live="polite"></p>
+          </div>
+
+          <button class="btn btn-primary" type="submit">Arizani yuborish</button>
+          <p id="formSuccess" class="form-success" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© 2026 EduLearn Academy. Barcha huquqlar himoyalangan.</p>
+      <nav aria-label="Footer havolalari">
+        <ul class="footer-links">
+          <li><a href="about.html">Akademiya haqida</a></li>
+          <li><a href="contact.html">Qo'llab-quvvatlash</a></li>
+          <li><a href="register.html">Ariza topshirish</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/app.min.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tanlangan kurs bo'yicha batafsil ma'lumot: mentor, davomiylik, narx, boshlanish sanasi va dars jadvali.">
+  <meta name="theme-color" content="#0f4c5c">
+  <title>EduLearn Academy | Kurs tafsilotlari</title>
+  <link rel="stylesheet" href="css/app.min.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Asosiy kontentga o'tish</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="EduLearn Academy bosh sahifa">
+        <img src="images/icons/logo-mark.svg" alt="" width="36" height="36">
+        <span>EduLearn Academy</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Navigatsiyani ochish yoki yopish">
+        <span class="nav-toggle-text">Menyu</span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Asosiy navigatsiya">
+        <ul class="nav-list">
+          <li><a href="index.html">Bosh sahifa</a></li>
+          <li><a href="courses.html">Kurslar</a></li>
+          <li><a href="instructors.html">Mentorlar</a></li>
+          <li><a href="schedule.html">Jadval</a></li>
+          <li><a href="register.html">Ro'yxatdan o'tish</a></li>
+          <li><a href="about.html">Akademiya haqida</a></li>
+          <li><a href="contact.html">Aloqa</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-hero section" aria-labelledby="details-title">
+      <div class="container">
+        <p class="eyebrow">Kurs Tafsilotlari</p>
+        <h1 id="details-title">Tanlangan kurs bo'yicha to'liq ma'lumot</h1>
+        <p>Bu sahifa URL ichidagi <code>id</code> parametriga qarab kurs ma'lumotini <code>courses.json</code> dan chiqaradi.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="details-content-title">
+      <div class="container">
+        <h2 id="details-content-title" class="visually-hidden">Kurs tafsilotlari kontenti</h2>
+        <div class="details-grid" id="course-details-container" aria-live="polite">
+          <article class="card">
+            <h3>Kurs ma'lumotlari yuklanmoqda...</h3>
+            <p class="muted">Agar matn o'zgarmasa, kurs sahifasidan ushbu sahifaga qayta o'ting.</p>
+          </article>
+          <aside class="card details-aside">
+            <h3>Tanlashda yordam kerakmi?</h3>
+            <p>Mutaxassislarimiz sizga daraja va maqsadingizga mos kursni tanlashda yordam beradi.</p>
+            <a class="btn btn-primary" href="contact.html">Aloqaga chiqish</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© 2026 EduLearn Academy. Barcha huquqlar himoyalangan.</p>
+      <nav aria-label="Footer havolalari">
+        <ul class="footer-links">
+          <li><a href="about.html">Akademiya haqida</a></li>
+          <li><a href="contact.html">Qo'llab-quvvatlash</a></li>
+          <li><a href="register.html">Ariza topshirish</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/app.min.js" defer></script>
+</body>
+</html>
